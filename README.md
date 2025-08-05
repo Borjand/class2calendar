@@ -10,9 +10,9 @@ Convierte planillas de clases en formato Excel en archivos `.ics` para importar 
 ## 🚀 Uso
 
 ```bash
-python -m class2calendar.main \
-    planificacion.xlsx "Grupo 66" \
-    "Unnamed: 5" Borja \
+python -m main.py \
+    planificacion.xlsx "Sheet" \
+    "Unnamed: 5" Name \
     "Unnamed: 2" \
     --columna_titulo "Unnamed: 4" \
-    --salida borja_clases.ics
+    --salida events.ics
