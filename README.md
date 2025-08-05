@@ -39,19 +39,11 @@ python class2calendar/main.py <excel> <hoja> <columna_profesor> <nombre_profesor
 ## 🚀 Ejemplo de uso
 
 ```bash
-<<<<<<< HEAD
 python -m main.py \
-    planificacion.xlsx "Sheet" \
-    "Unnamed: 5" Name \
-    "Unnamed: 2" \
-    --columna_titulo "Unnamed: 4" \
-    --salida events.ics
-=======
-python class2calendar/main.py \
     planificacion.xlsx \
     "Hoja" \
     "Unnamed: 5" \
-    Name \
+    Borja \
     "Unnamed: 2" \
     --columna_titulo "Unnamed: 4" \
     --salida clases.ics
@@ -68,4 +60,3 @@ Este comando:
 ---
 
 
->>>>>>> 87de1b1 (Updated README.md)
