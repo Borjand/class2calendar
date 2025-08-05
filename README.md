@@ -52,10 +52,10 @@ python -m main.py \
 Este comando:
 
 - Carga la hoja `"Hoja"` del archivo `planificacion.xlsx`
-- Busca las filas donde la columna 5 `"Unnamed: 5"` contenga el nombre `Name`
-- Extrae la fecha, hora y aula desde `"Unnamed: 2"`
-- Usa `"Unnamed: 4"` como descripción de la clase
-- Genera el archivo `borja_clases.ics`
+- Busca las filas donde la columna 5 `"Unnamed: 5"` contenga el nombre `Borja` 
+- Extrae la fecha, hora y aula desde `"Unnamed: 2"` (columna 2)
+- Usa `"Unnamed: 4"` como descripción de la clase (columna 4)
+- Genera el archivo `clases.ics`
 
 ---
 
